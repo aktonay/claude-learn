@@ -11,6 +11,8 @@ from prompt_toolkit.buffer import Buffer
 from core.cli_chat import CliChat
 
 
+import utils.transport
+import utils.session
 class CommandAutoSuggest(AutoSuggest):
     def __init__(self, prompts: List):
         self.prompts = prompts
