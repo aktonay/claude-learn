@@ -9,6 +9,8 @@ from core.claude import Claude
 from core.cli_chat import CliChat
 from core.cli import CliApp
 
+import utils.transport
+import utils.session
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
 
